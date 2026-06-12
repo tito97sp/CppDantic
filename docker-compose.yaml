@@ -3,7 +3,7 @@ services:
     build:
       context: ./docker
       dockerfile: Dockerfile
-    container_name: cpp26-reflection
+    container_name: cppdantic-dev
     stdin_open: true
     tty: true
     working_dir: /workspace

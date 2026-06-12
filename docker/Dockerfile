@@ -6,7 +6,9 @@ RUN apt update && apt install -y \
     g++-16 \
     cmake \
     ninja-build \
-    git
+    git \
+    nlohmann-json3-dev \
+    && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /workspace
 
