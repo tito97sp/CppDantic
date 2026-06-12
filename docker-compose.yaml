@@ -1,0 +1,11 @@
+services:
+  cpp26:
+    build:
+      context: ./docker
+      dockerfile: Dockerfile
+    container_name: cpp26-reflection
+    stdin_open: true
+    tty: true
+    working_dir: /workspace
+    volumes:
+      - ./:/workspace
